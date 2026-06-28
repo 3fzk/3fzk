@@ -1,6 +1,6 @@
 <div align="center">
   
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=Mumitza&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=35" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=3fzk&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=35" width="100%" />
 
   <br />
 
@@ -44,7 +44,7 @@
 
   <h3>📡 Hit Me Up</h3>
   
-  <a href="https://instagram.com/mumitza" target="_blank">
+  <a href="https://instagram.com/3fzk" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   &nbsp;

@@ -36,9 +36,9 @@
   <br /><br />
 
   <h3>📊 Stats</h3>
-  <img src="https://github-readme-stats.vercel.app/api?username=mumitza&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=3fzk&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
   <br /><br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mumitza&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3fzk&layout=compact&theme=tokyonight&hide_border=true" alt="languages" />
 
   <br /><br />
 
@@ -55,8 +55,8 @@
   <br /><br />
 
   <p>
-    📸 <b>IG:</b> @mumitza <br />
-    💬 <b>Discord:</b> mumitza
+    📸 <b>IG:</b> @alms.0x <br />
+    💬 <b>Discord:</b> @mumitza
   </p>
 
   <br />
